@@ -6,6 +6,8 @@
 
 NT8-MCP is a [Model Context Protocol](https://modelcontextprotocol.io) server plus a small NinjaTrader 8 AddOn. Your AI assistant gets **37 read-only tools**; NinjaTrader stays in your hands.
 
+[![nt8-mcp-lite MCP server](https://glama.ai/mcp/servers/fondeoreal/nt8-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/fondeoreal/nt8-mcp-lite)
+
 *Documentación en español: [README.es.md](README.es.md)*
 
 ## Safe by design
@@ -28,6 +30,10 @@ Everything runs on `127.0.0.1`. No cloud, no telemetry, no account credentials.
 | **Market** | instrument specs (tick size/value, expiry), instrument search, trading hours, quotes |
 | **Price history** | data inventory, OHLCV bars (tick/volume/range/second/minute/day…), bars from CSV, price statistics (ATR, ranges, volatility) |
 | **Strategies & code** | running strategies, ATM templates, list / outline / read / search your NinjaScript `.cs` files |
+
+## On Glama
+
+Browse the tools and the quality score on the [NT8-MCP Lite listing on Glama](https://glama.ai/mcp/servers/fondeoreal/nt8-mcp-lite). The server needs a Windows PC with NinjaTrader 8, so the tools only return your data when it runs on your own machine.
 
 ## Requirements
 
